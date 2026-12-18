@@ -45,19 +45,26 @@ Express 5 + EJS + MVC + JSON storage.
 npm install
 npm run dev
 npm test
-- $routes = @'
-  | Method | Path | Purpose |
-  | :--- | :--- | :--- |
-  | `GET` | `/` | Home |
-  | `GET` | `/about` | About |
-  | `GET` | `/books` | Catalog (`q`, `genre`, `sort`, `order`) |
-  | `GET` | `/books/new` | Create form |
-  | `POST` | `/books` | Create book |
-  | `GET` | `/books/:id` | Book details |
-  | `GET` | `/books/:id/edit` | Edit form |
-  | `POST` | `/books/:id` | Update book |
-  | `POST` | `/books/:id/delete` | Delete book |
-  | `GET` | `/calculator` | Calculator UI |
-  | `POST` | `/calculator` | Calculate late fee |
-  '@
-  Set-Clipboard $routes
+Rules
+Book fields: id, title, author, isbn, year, genre, copiesTotal, createdAt, updatedAt.
+
+Unique isbn returns 409 Conflict.
+
+A1 late fee calculator preserved in lib/calculator.js.
+
+Method	Path	Purpose
+GET	/	Home
+GET	/about	About
+GET	/books	Catalog (q, genre, sort, order)
+GET	/books/new	Create form
+POST	/books	Create book
+GET	/books/:id	Book details
+GET	/books/:id/edit	Edit form
+POST	/books/:id	Update book
+POST	/books/:id/delete	Delete book
+GET	/calculator	Calculator UI
+POST	/calculator	Calculate late fee
+Method	Path	Purpose
+GET	/api/books	List books
+GET	/api/books/:id	Get book by ID
+GET	/api/calculate	Late fee JSON
