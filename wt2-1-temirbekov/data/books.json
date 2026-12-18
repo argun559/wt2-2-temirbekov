@@ -1,0 +1,90 @@
+[
+  {
+    "id": "11111111-1111-4111-8111-111111111101",
+    "title": "Clean Code — Аргын (se-2523)",
+    "author": "Robert C. Martin",
+    "isbn": "9780132350884",
+    "year": 2008,
+    "genre": "programming",
+    "copiesTotal": 5,
+    "createdAt": "2026-09-10T10:00:00.000Z",
+    "updatedAt": "2026-09-10T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111102",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "isbn": "9780262033848",
+    "year": 2009,
+    "genre": "programming",
+    "copiesTotal": 4,
+    "createdAt": "2026-09-11T10:00:00.000Z",
+    "updatedAt": "2026-09-11T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111103",
+    "title": "1984",
+    "author": "George Orwell",
+    "isbn": "9780451524935",
+    "year": 1949,
+    "genre": "fiction",
+    "copiesTotal": 6,
+    "createdAt": "2026-09-12T10:00:00.000Z",
+    "updatedAt": "2026-09-12T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111104",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "isbn": "9780553380163",
+    "year": 1988,
+    "genre": "science",
+    "copiesTotal": 3,
+    "createdAt": "2026-09-13T10:00:00.000Z",
+    "updatedAt": "2026-09-13T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111105",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "isbn": "9780062316097",
+    "year": 2011,
+    "genre": "history",
+    "copiesTotal": 5,
+    "createdAt": "2026-09-14T10:00:00.000Z",
+    "updatedAt": "2026-09-14T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111106",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "isbn": "9780547928227",
+    "year": 1937,
+    "genre": "fantasy",
+    "copiesTotal": 7,
+    "createdAt": "2026-09-15T10:00:00.000Z",
+    "updatedAt": "2026-09-15T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111107",
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "isbn": "9780553296983",
+    "year": 1947,
+    "genre": "biography",
+    "copiesTotal": 2,
+    "createdAt": "2026-09-16T10:00:00.000Z",
+    "updatedAt": "2026-09-16T10:00:00.000Z"
+  },
+  {
+    "id": "11111111-1111-4111-8111-111111111108",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "isbn": "9781449373320",
+    "year": 2017,
+    "genre": "programming",
+    "copiesTotal": 3,
+    "createdAt": "2026-09-17T10:00:00.000Z",
+    "updatedAt": "2026-09-17T10:00:00.000Z"
+  }
+]

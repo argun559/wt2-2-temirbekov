@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Variant 1 — Library Late Fee Calculator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">Variant 1 · Library &amp; Book Loans</p>
+      <h1>Book Loan Late Fee Calculator</h1>
+      <p class="subtitle">Regular: 50 KZT/day · Rare: 200 KZT/day · Cap: 5 000 KZT</p>
+    </header>
+
+    <form class="card form-grid" action="/calculate" method="POST">
+      <div class="field">
+        <label for="dueDate">Due Date</label>
+        <input
+          id="dueDate"
+          name="dueDate"
+          type="date"
+          min="1900-01-01"
+          max="2100-12-31"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="returnDate">Return Date</label>
+        <input
+          id="returnDate"
+          name="returnDate"
+          type="date"
+          min="1900-01-01"
+          max="2100-12-31"
+          required
+        />
+      </div>
+
+      <div class="field">
+        <label for="bookType">Book Type</label>
+        <select id="bookType" name="bookType" required>
+          <option value="">Select book type</option>
+          <option value="regular">regular (50 KZT / day)</option>
+          <option value="rare">rare (200 KZT / day)</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Calculate Fee</button>
+    </form>
+
+    <nav class="nav-links" aria-label="Navigation">
+      <a href="/api/history">JSON History API</a>
+      <a href="/about">About &amp; Variant Info</a>
+    </nav>
+
+    <footer class="footer">
+      <span>Argyn Temirbekov · ID: 251091 · Variant 1</span>
+    </footer>
+  </main>
+</body>
+</html>
+

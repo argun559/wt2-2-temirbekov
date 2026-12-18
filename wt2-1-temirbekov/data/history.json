@@ -1,0 +1,210 @@
+[
+  {
+    "id": "03f57653-bde0-406d-9d48-e76f28b8e6e0",
+    "input": {
+      "dueDate": "2026-10-01",
+      "returnDate": "2026-10-05",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 4,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 800,
+      "status": "late"
+    },
+    "createdAt": "2026-12-14T16:25:34.714Z"
+  },
+  {
+    "id": "9eaa6f5a-ff7e-43ed-b8b7-1ab634e74560",
+    "input": {
+      "dueDate": "2026-12-01",
+      "returnDate": "2026-12-05",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 4,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 800,
+      "status": "late"
+    },
+    "createdAt": "2026-12-14T16:48:30.275Z"
+  },
+  {
+    "id": "5b4c1062-a91a-4d79-ae66-ec2bff5db34f",
+    "input": {
+      "dueDate": "2026-10-10",
+      "returnDate": "2026-11-01",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 22,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 4400,
+      "status": "late"
+    },
+    "createdAt": "2026-12-14T16:49:48.213Z"
+  },
+  {
+    "id": "4ddfbc6e-c06b-42cc-bc23-49f49b406a9d",
+    "input": {
+      "dueDate": "2026-10-10",
+      "returnDate": "2026-10-01",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 0,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 0,
+      "status": "on time"
+    },
+    "createdAt": "2026-12-14T16:50:00.852Z"
+  },
+  {
+    "id": "1edf152d-f0bd-4c01-9ea8-33322e97bb6e",
+    "input": {
+      "dueDate": "2026-10-31",
+      "returnDate": "2026-10-01",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 0,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 0,
+      "status": "on time"
+    },
+    "createdAt": "2026-12-14T16:50:14.411Z"
+  },
+  {
+    "id": "acabc70e-111a-412c-9de4-3db47eae45ca",
+    "input": {
+      "dueDate": "2026-10-31",
+      "returnDate": "2026-09-10",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 0,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 0,
+      "status": "on time"
+    },
+    "createdAt": "2026-12-14T16:50:44.819Z"
+  },
+  {
+    "id": "4a3beb8f-ac78-47c0-a548-62b0530e4324",
+    "input": {
+      "dueDate": "2026-10-31",
+      "returnDate": "2026-09-10",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 0,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 0,
+      "status": "on time"
+    },
+    "createdAt": "2026-12-14T16:50:48.694Z"
+  },
+  {
+    "id": "77e21a81-fc20-4bd9-9fb7-2101b05043de",
+    "input": {
+      "dueDate": "2026-10-31",
+      "returnDate": "2026-09-10",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 0,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 0,
+      "status": "on time"
+    },
+    "createdAt": "2026-12-14T16:51:36.976Z"
+  },
+  {
+    "id": "a17ee0ad-7761-4e8a-9533-461f04fcb806",
+    "input": {
+      "dueDate": "2026-10-01",
+      "returnDate": "2026-10-05",
+      "bookType": "regular"
+    },
+    "result": {
+      "overdueDays": 4,
+      "ratePerDay": 50,
+      "maxFee": 5000,
+      "fee": 200,
+      "status": "late"
+    },
+    "createdAt": "2026-12-14T16:53:55.926Z"
+  },
+  {
+    "id": "15557c54-3e1e-4f0c-86d1-78711290b46a",
+    "input": {
+      "dueDate": "2026-10-01",
+      "returnDate": "2026-10-05",
+      "bookType": "regular"
+    },
+    "result": {
+      "overdueDays": 4,
+      "ratePerDay": 50,
+      "maxFee": 5000,
+      "fee": 200,
+      "status": "late"
+    },
+    "createdAt": "2026-12-14T16:54:03.292Z"
+  },
+  {
+    "id": "730c61aa-dbc5-4e40-b13c-36560da2ad72",
+    "input": {
+      "dueDate": "2026-12-17",
+      "returnDate": "2026-12-23",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 6,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 1200,
+      "status": "late"
+    },
+    "createdAt": "2026-12-17T10:22:03.628Z"
+  },
+  {
+    "id": "1750630f-8245-4780-b3ec-2c545aec6e86",
+    "input": {
+      "dueDate": "2026-12-17",
+      "returnDate": "2026-12-23",
+      "bookType": "rare"
+    },
+    "result": {
+      "overdueDays": 6,
+      "ratePerDay": 200,
+      "maxFee": 5000,
+      "fee": 1200,
+      "status": "late"
+    },
+    "createdAt": "2026-12-17T10:30:30.408Z"
+  },
+  {
+    "id": "e775d6c4-c218-4db0-b913-15d8fade16d7",
+    "input": {
+      "dueDate": "2026-12-17",
+      "returnDate": "2026-12-24",
+      "bookType": "regular"
+    },
+    "result": {
+      "overdueDays": 7,
+      "ratePerDay": 50,
+      "maxFee": 5000,
+      "fee": 350,
+      "status": "late"
+    },
+    "createdAt": "2026-12-17T10:35:37.061Z"
+  }
+]

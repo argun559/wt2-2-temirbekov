@@ -1,0 +1,64 @@
+<%- include('../partials/header') %>
+
+<h1><%= mode === 'edit' ? 'Edit Book' : 'Add New Book' %></h1>
+
+<form class="card form-grid" method="POST" action="<%= actionUrl %>">
+  <label>
+    Title
+    <input type="text" name="title" value="<%= book.title || '' %>" required minlength="2" maxlength="200">
+    <% if (fieldErrors.title) { %>
+      <span class="field-error"><%= fieldErrors.title %></span>
+    <% } %>
+  </label>
+
+  <label>
+    Author
+    <input type="text" name="author" value="<%= book.author || '' %>" required minlength="2" maxlength="120">
+    <% if (fieldErrors.author) { %>
+      <span class="field-error"><%= fieldErrors.author %></span>
+    <% } %>
+  </label>
+
+  <label>
+    ISBN (10 or 13 digits)
+    <input type="text" name="isbn" value="<%= book.isbn || '' %>" required pattern="^(\d{10}|\d{13})$">
+    <% if (fieldErrors.isbn) { %>
+      <span class="field-error"><%= fieldErrors.isbn %></span>
+    <% } %>
+  </label>
+
+  <label>
+    Publication Year
+    <input type="number" name="year" value="<%= book.year ?? '' %>" required min="1450" max="<%= new Date().getFullYear() %>">
+    <% if (fieldErrors.year) { %>
+      <span class="field-error"><%= fieldErrors.year %></span>
+    <% } %>
+  </label>
+
+  <label>
+    Genre
+    <select name="genre" required>
+      <% genres.forEach((g) => { %>
+        <option value="<%= g %>" <%= book.genre === g ? 'selected' : '' %>><%= g %></option>
+      <% }) %>
+    </select>
+    <% if (fieldErrors.genre) { %>
+      <span class="field-error"><%= fieldErrors.genre %></span>
+    <% } %>
+  </label>
+
+  <label>
+    Copies Total
+    <input type="number" name="copiesTotal" value="<%= book.copiesTotal ?? '' %>" required min="1" max="10000">
+    <% if (fieldErrors.copiesTotal) { %>
+      <span class="field-error"><%= fieldErrors.copiesTotal %></span>
+    <% } %>
+  </label>
+
+  <div class="actions">
+    <button class="btn" type="submit"><%= mode === 'edit' ? 'Save Changes' : 'Create Book' %></button>
+    <a class="btn btn-secondary" href="/books">Cancel</a>
+  </div>
+</form>
+
+<%- include('../partials/footer') %>

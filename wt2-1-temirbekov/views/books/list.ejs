@@ -1,0 +1,87 @@
+<%- include('../partials/header') %>
+
+<div class="page-head">
+  <h1>Books Catalog</h1>
+  <a class="btn" href="/books/new">+ Add Book</a>
+</div>
+
+<% if (notice) { %>
+  <div class="notice"><%= notice %></div>
+<% } %>
+
+<form class="filter-bar" method="GET" action="/books">
+  <label>
+    Search
+    <input type="text" name="q" value="<%= filters.q %>" placeholder="Title, author, ISBN">
+  </label>
+
+  <label>
+    Genre
+    <select name="genre">
+      <option value="">All genres</option>
+      <% genres.forEach((g) => { %>
+        <option value="<%= g %>" <%= filters.genre === g ? 'selected' : '' %>><%= g %></option>
+      <% }) %>
+    </select>
+  </label>
+
+  <label>
+    Sort by
+    <select name="sort">
+      <% sortFields.forEach((f) => { %>
+        <option value="<%= f %>" <%= filters.sort === f ? 'selected' : '' %>><%= f %></option>
+      <% }) %>
+    </select>
+  </label>
+
+  <label>
+    Order
+    <select name="order">
+      <option value="asc" <%= filters.order === 'asc' ? 'selected' : '' %>>Ascending</option>
+      <option value="desc" <%= filters.order === 'desc' ? 'selected' : '' %>>Descending</option>
+    </select>
+  </label>
+
+  <button class="btn" type="submit">Apply</button>
+  <a class="btn btn-secondary" href="/books">Reset</a>
+</form>
+
+<% if (books.length === 0) { %>
+  <p>No books found.</p>
+<% } else { %>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Author</th>
+          <th>ISBN</th>
+          <th>Year</th>
+          <th>Genre</th>
+          <th>Copies</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% books.forEach((b) => { %>
+          <tr>
+            <td><a href="/books/<%= b.id %>"><%= b.title %></a></td>
+            <td><%= b.author %></td>
+            <td><%= b.isbn %></td>
+            <td><%= b.year %></td>
+            <td><%= b.genre %></td>
+            <td><%= b.copiesTotal %></td>
+            <td class="row-actions">
+              <a href="/books/<%= b.id %>/edit">Edit</a>
+              <form method="POST" action="/books/<%= b.id %>/delete" onsubmit="return confirm('Delete this book?');">
+                <button class="link-danger" type="submit">Delete</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+<% } %>
+
+<%- include('../partials/footer') %>

@@ -1,0 +1,27 @@
+<%- include('../partials/header') %>
+
+<% if (notice) { %>
+  <div class="notice"><%= notice %></div>
+<% } %>
+
+<div class="card">
+  <h1><%= book.title %></h1>
+  <p><strong>Author:</strong> <%= book.author %></p>
+  <p><strong>ISBN:</strong> <%= book.isbn %></p>
+  <p><strong>Year:</strong> <%= book.year %></p>
+  <p><strong>Genre:</strong> <%= book.genre %></p>
+  <p><strong>Copies Total:</strong> <%= book.copiesTotal %></p>
+  <p><strong>ID:</strong> <%= book.id %></p>
+  <p><strong>Created:</strong> <%= book.createdAt %></p>
+  <p><strong>Updated:</strong> <%= book.updatedAt %></p>
+
+  <div class="actions">
+    <a class="btn" href="/books/<%= book.id %>/edit">Edit</a>
+    <form method="POST" action="/books/<%= book.id %>/delete" onsubmit="return confirm('Delete this book?');">
+      <button class="btn btn-danger" type="submit">Delete</button>
+    </form>
+    <a class="btn btn-secondary" href="/books">Back to List</a>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>
